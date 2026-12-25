@@ -1,20 +1,27 @@
-# Gutierrezje Tap
+# gutierrezje/tap
 
-## How do I install packages?
+Homebrew formulae by [gutierrezje](https://github.com/gutierrezje).
 
-`brew install gutierrezje/tap/<package>`
+| Formula | Description |
+| ------- | ----------- |
+| `diffowl` | [DiffOwl](https://github.com/gutierrezje/diffowl), a local AI code review CLI |
 
-You can also run `brew tap gutierrezje/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
+## Install
 
-Or, in a `brew bundle` `Brewfile`:
+Use the full name. Homebrew asks you to trust the formula the first time:
 
-```ruby
-tap "gutierrezje/tap"
-brew "<formula>"
-cask "<cask>"
+```bash
+brew install gutierrezje/tap/diffowl
 ```
 
-## Documentation
+In a `Brewfile`:
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+```ruby
+brew "gutierrezje/tap/diffowl", trusted: true
+```
+
+If you already installed DiffOwl with Homebrew's npm, remove that copy first:
+
+```bash
+"$(brew --prefix)/bin/npm" uninstall --global diffowl
+```
