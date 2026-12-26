@@ -5,6 +5,12 @@ class Diffowl < Formula
   sha256 "6d66c01712e8f68ca3d916775b48603579365eaf66c45fbc59913963954913f1"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/gutierrezje/homebrew-tap/releases/download/diffowl-0.7.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "6b06ae50326920ddeafa03271fd4fdf7068f0d4bb9a384574955a7e0dc5dac69"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "4eff23bf97b607ddd5d7fd904f7b00527cf5666fede600f1210ac64f5267acb7"
+  end
+
   depends_on "node"
 
   # OpenCode reviews need lsof, which macOS already includes.
